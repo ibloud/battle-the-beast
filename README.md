@@ -2,6 +2,10 @@
 
 A self-contained interactive story atlas for IBLoud’s nonlinear *Battle the Beast* archive. The browser experience is built with Vite, vanilla JavaScript, and InkJS; the source narrative remains in Ink.
 
+## Repository instructions and contribution entry
+
+Start with [AGENTS.md](AGENTS.md), explicitly read the [shared ecosystem instructions](https://github.com/ibloud/ibloud.github.io/blob/main/docs/ECOSYSTEM_INSTRUCTIONS.md), then follow local sources and existing issues/PRs. A link does not load instructions automatically. Local canon, privacy, security, licensing and release gates remain authoritative.
+
 ## Project boundaries
 
 This is an unofficial transformative fan project inspired by Lev Grossman’s novels and Syfy’s television adaptation of *The Magicians*. The canon compass labels adaptation reference points, original characters, alternate origins, and interpretation. It does not imply affiliation, a license, or authority over franchise canon.
