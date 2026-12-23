@@ -6,7 +6,7 @@
 
 This repository preserves a nonlinear story experiment written in conversation with Syfy's *The Magicians*. It is not Veiled Dominion canon, a commercial adaptation license, or proof that later mechanics were already fully designed here.
 
-See [Wattpad Archive Review and Practice Findings](WATTPAD_ARCHIVE_REVIEW.md) for the recovered seven-work chapter map, publication chronology, contest-time television context, creative strengths, development questions, and boundaries on what transfers to original projects.
+See [Wattpad archive retrospective](WATTPAD_ARCHIVE_REVIEW.md) for verified public contest context, franchise-neutral craft questions, and boundaries on transferring lessons to original projects; private archive detail is excluded.
 
 ## Contribution to the wider practice
 
