@@ -6,6 +6,8 @@
 
 This repository preserves a nonlinear story experiment written in conversation with Syfy's *The Magicians*. It is not Veiled Dominion canon, a commercial adaptation license, or proof that later mechanics were already fully designed here.
 
+See [Wattpad archive retrospective](WATTPAD_ARCHIVE_REVIEW.md) for verified public contest context, franchise-neutral craft questions, and boundaries on transferring lessons to original projects; private archive detail is excluded.
+
 ## Contribution to the wider practice
 
 The archive provides evidence of sustained work with fragmented identity, consequence across resets, ensemble interdependence, multimodal story navigation, repair instead of erasure, and audiences assembling a system from distributed evidence.
@@ -23,7 +25,7 @@ See [From Battle the Beast to Veiled Dominion](VEILED_DOMINION_LINEAGE.md) for t
 ## Assistance needed
 
 - Verify archive dates and surviving source links.
-- Refine episode-level canon annotations.
+- Refine episode-level canon annotations against authoritative episodes and separately audit the novels.
 - Test the Ink story and keyboard/screen-reader experience.
 - Separate cleared original media from historical third-party references.
 - Test whether fragmented discovery works without prior franchise knowledge.
